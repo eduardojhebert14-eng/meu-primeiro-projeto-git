@@ -1,0 +1,16 @@
+h1{ 
+
+    color: blue;
+}
+
+h1{
+
+    color: brown;
+}
+
+h1{
+
+    color: cadetblue;
+}
+
+/* Pelo exemplo de cima podemos ver que css manteve a última cor escrita */

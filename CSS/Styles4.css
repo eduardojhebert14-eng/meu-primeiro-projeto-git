@@ -1,0 +1,14 @@
+/*Sempre que for estilizar um elemento no css pela (class) do html precisa usar ( . ponto ) */
+
+.texto{
+
+    color: blue;
+    font-weight: bold;
+
+}
+.botão{
+
+    font-size: 40px;
+    
+}
+

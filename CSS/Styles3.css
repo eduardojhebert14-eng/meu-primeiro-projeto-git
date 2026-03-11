@@ -1,0 +1,20 @@
+/* Sempre que for estilizar um elemento no css pelo (id) do html precisa usar (# hashtag) */
+
+#titulo{
+
+    color: brown;
+    font-size: 60px;
+}
+#paragrafo{
+
+    color: crimson;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+#botão{
+
+    background-color: blue;
+    font-size: 30px;
+
+}

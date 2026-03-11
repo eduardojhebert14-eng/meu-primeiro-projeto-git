@@ -1,0 +1,44 @@
+/*
+
+  UNIDADES DE MEDIDAS
+
+  .... -> ABSOLUTAS
+  .... px (pixels)
+  .... in (incles / polegadas)
+  .... cm  / mm ( centimetro / milímetro )
+
+  .... -> RELATIVAS
+  .... % calcula o tamanho ao elemento pai
+  .... vw (view width ) 1vw é 1% da largura da janela do navegador
+  .... vh (view height) 1vh é 1% da largura da janela do navegador
+  .... em = emphemeral unit = unidade transitória = ela vai transitando
+  .... em é uma unidade relativa ao elemento pai
+  .... rem = root emphemeral unit = raiz unidade trasitória = o rem sempre vai buscar o elemento mais da raiz (no começo)
+  .... rem é uma undade relativa ao elemento raiz
+  */
+
+  .avô{
+
+    font-size: 16px;
+  }
+
+  .pai{
+    width: 50vw;
+    height: 50vw;
+    background-color: blue;
+    color: white;
+    font-size: 2em;
+    
+    
+    
+    
+  }
+  .filho{
+
+   width: 50%;
+   height: 50%;
+   background-color: brown;
+   color:aliceblue;
+   font-size: 2em;
+  }
+

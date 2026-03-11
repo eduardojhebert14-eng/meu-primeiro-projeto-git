@@ -1,0 +1,16 @@
+
+h1 {
+        color: rgb(0, 255, 21);
+        background-color: black;
+}
+
+    p {
+
+        color: brown;
+        font-size: 20px;
+    }
+
+    button {
+
+        background-color: chartreuse;
+        border-color: chocolate; }

@@ -1,0 +1,23 @@
+.box{
+    width: 50px;
+
+    height: 50px;
+
+    background: #ff1493;
+
+    margin-top: 20px;
+    margin-bottom: 30px;
+    margin-right: 10px;
+    margin-left: 5px;
+    /* Para colocar uma margem pode ser escrito essa forma */
+    
+    /* Ou dessa forma em uma linha só (atalho do relógio)*/
+    margin: 10px 30px 10px 5px;
+         /* 12h  15h  18h  21h */
+
+    padding:10px 30px 10px 5px;     
+        
+    }
+
+
+

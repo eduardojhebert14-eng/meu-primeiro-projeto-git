@@ -1,0 +1,21 @@
+
+* {
+
+    box-sizing: content-box;
+    /* O border-box independente do que vai acontecer ele sempre 
+    vai manter a mesma medida do width e height*/
+}
+
+
+.box{
+
+    width: 100px;
+    height: 100px;
+    background-color: aqua;
+    padding: 20px;
+    border: 10px solid coral;
+
+    
+
+    }
+
